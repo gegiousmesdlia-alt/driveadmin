@@ -1,0 +1,11 @@
+:root{--bg:#eef2f0;--card:#fff;--ink:#14231d;--line:#cbd6d0;--road:#0b6b47;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1714;--card:#18231f;--ink:#e8f0ec;--line:#31433a;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Overpass,system-ui,sans-serif}
+header{background:var(--road);color:#fff;padding:16px}header a{color:#fff}
+.warn{background:#ffc52e;color:#14231d;padding:10px 16px;font-weight:600}
+main{max-width:900px;margin:auto;padding:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:12px}
+img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+input,select,textarea,button{font:inherit;width:100%;padding:10px;margin:4px 0;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+input[type=checkbox]{width:auto}button{background:var(--road);color:#fff;font-weight:600;cursor:pointer}
