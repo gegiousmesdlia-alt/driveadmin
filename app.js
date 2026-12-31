@@ -10,5 +10,5 @@ export const money=n=>'$'+Number(n).toLocaleString('en-US',{maximumFractionDigit
 export const monthly=(bal,apr,n)=>{const r=apr/1200;return Math.round((r?bal*r/(1-Math.pow(1+r,-n)):bal/n)*100)/100};
 export const due=(start,m)=>{const d=new Date(start+'T12:00'),day=d.getDate();d.setDate(1);d.setMonth(d.getMonth()+m);d.setDate(Math.min(day,new Date(d.getFullYear(),d.getMonth()+1,0).getDate()));return d};
 // 2. Fill these in
-export const SITE="export const SITE="https://easydrive-drab.vercel.app/";
+export const SITE="https://easydrive-drab.vercel.app/";
 export const VAPID="BC7duCz72q1XjBHuxzloNfDgC0CiZzMzTBszDvBTZTs0TR2xUNTr2FA_U2PvdraiHuc9fQhe1-l5p7naG3sRtA0";
